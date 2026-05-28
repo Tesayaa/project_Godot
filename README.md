@@ -1,6 +1,6 @@
 # Polar Rift Prototype
 
-Polar Rift Prototype is a small 3D prototype built with Godot 4. The project currently contains a basic scene with an orthographic camera, lighting, ground, and a simple player placeholder.
+Polar Rift Prototype is a small 3D prototype built with Godot 4. The project currently contains a basic scene with an orthographic camera, lighting, ground, and a controllable player placeholder.
 
 ## Screenshots / GIF
 
@@ -14,7 +14,7 @@ UI screenshots are not added yet. They will be included as the prototype grows.
 
 ## Project Status
 
-Current status: early prototype.
+Current status: early prototype with basic player movement.
 
 ## Run
 
@@ -34,6 +34,11 @@ godot4 --path .
 ```
 
 If your Godot executable is named `godot`, use that command instead.
+
+Controls:
+
+- `W`, `A`, `S`, `D`
+- Arrow keys
 
 ## Tests
 
